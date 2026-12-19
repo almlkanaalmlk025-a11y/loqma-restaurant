@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="لقمة - أكل بطعم يفرّحك. تصفح المنيو واطلب وجبتك أونلاين.">
+<title>لقمة | Loqma Restaurant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home"><span class="logo-icon">ل</span><span>لقمة<small>LOQMA RESTAURANT</small></span></a>
+  <nav><a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#about">عن لقمة</a><a href="#assistant">اسأل لقمة</a></nav>
+  <button class="cart-open" id="cart-open">السلة <span id="cart-count">0</span></button>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-text"><span class="eyebrow">طازة • لذيذ • معمول بحب</span><h1>كل لقمة<br><em>وراها حكاية.</em></h1>
+ <p>من أول قضمة لآخر واحدة، حضّر نفسك لتجربة مليانة طعم وسعادة. اختار اللي بتحبه وسيب الباقي علينا.</p>
+ <div class="hero-buttons"><a class="btn dark" href="#menu">اطلب دلوقتي <span>←</span></a><a class="text-link" href="#about">اكتشف حكايتنا</a></div>
+ <div class="hero-meta"><span>✦ مكونات طازجة يومياً</span><span>✦ طعم يستاهل التجربة</span></div></div>
+ <div class="hero-visual"><div class="sun"></div><div class="hero-food">🍔</div><div class="food-sticker sticker-one">YUMMY!</div><div class="food-sticker sticker-two">100%<small>طعم حقيقي</small></div><div class="hero-caption">لقمة تظبط يومك 😋</div></div>
+</section>
+<section class="strip"><div><b>طعم مميز</b><small>كل يوم من أول وجديد</small></div><span>✳</span><div><b>اختيارات كتير</b><small>لكل الأذواق</small></div><span>✳</span><div><b>طلب سهل</b><small>اختار واطلب في ثواني</small></div></section>
+<section class="section menu-section" id="menu">
+ <div class="section-head"><div><span class="eyebrow">اختار مزاجك</span><h2>منيو معمول <em>على مزاجك.</em></h2></div><p>أكلات بنحب نعملها، ونتمنى تحب تاكلها.</p></div>
+ <div class="filters" id="filters"><button class="active" data-category="الكل">الكل</button><button data-category="برجر">برجر</button><button data-category="ساندوتشات">ساندوتشات</button><button data-category="بيتزا">بيتزا</button><button data-category="جانبيات">جانبيات</button><button data-category="مشروبات">مشروبات</button><button data-category="حلويات">حلويات</button><button data-category="عروض">عروض</button></div>
+ <div class="menu-grid" id="menu-grid"><div class="loading">بنجهز المنيو...</div></div>
+</section>
+<section class="about" id="about"><div class="about-art"><div class="about-plate">🍟</div><span class="about-note">made with<br>♡ & care</span></div><div class="about-copy"><span class="eyebrow">إحنا مين؟</span><h2>مش مجرد أكل،<br><em>دي لقمة سعادة.</em></h2><p>في لقمة بنؤمن إن الأكل الحلو بيجمع الناس وبيخلّي اللحظات العادية أحلى. عشان كده بنهتم بالتفاصيل، من اختيار المكونات لحد ما طلبك يوصل.</p><div class="about-points"><span>✓ مكونات مختارة</span><span>✓ تحضير وقت الطلب</span><span>✓ اهتمام بكل تفصيلة</span></div></div></section>
+<section class="assistant" id="assistant"><div class="assistant-copy"><span class="eyebrow">مساعد لقمة</span><h2>محتار تختار إيه؟<br><em>اسأل لقمة!</em></h2><p>اسأل عن المنيو أو الأسعار أو مواعيد العمل أو طريقة الطلب، وهنساعدك بالمعلومات المتاحة.</p><div class="suggestions"><button data-q="ما هي مواعيد العمل؟">مواعيد العمل؟</button><button data-q="عندكم عروض؟">عندكم عروض؟</button><button data-q="ازاي اطلب؟">إزاي أطلب؟</button></div></div>
+ <div class="chat"><div class="chat-top"><div class="chat-avatar">ل</div><div><b>مساعد لقمة</b><small><i></i> جاهز يساعدك</small></div><span>•••</span></div><div class="chat-body" id="chat-body"><div class="bubble bot">أهلاً بيك في لقمة! 👋<br>تحب تعرف إيه عن المنيو أو الطلب؟</div></div><form id="chat-form"><input id="chat-input" placeholder="اكتب سؤالك هنا..." required><button type="submit">➤</button></form><div class="chat-foot">مساعد تجريبي يعتمد على معلومات المطعم.</div></div>
+</section>
+</main>
+<footer><a class="logo" href="#home"><span class="logo-icon">ل</span><span>لقمة<small>LOQMA RESTAURANT</small></span></a><p>© 2026 لقمة — مشروع تجريبي للتعلم.</p><span>صنع بحب ♥</span></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-panel" id="cart-panel"><div class="cart-head"><h3>سلة طلباتك</h3><button id="cart-close">✕</button></div><div class="cart-items" id="cart-items"><p class="empty">السلة لسه فاضية. اختار حاجة بتحبها!</p></div><div class="cart-bottom"><div class="total"><span>الإجمالي</span><b id="cart-total">0 جنيه</b></div><button class="btn dark full" id="checkout">كمّل الطلب ←</button></div></aside>
+<div class="modal-wrap" id="order-modal"><div class="modal"><button class="modal-close" id="modal-close">✕</button><span class="eyebrow">آخر خطوة</span><h3>هنوصّل طلبك فين؟</h3><p>اكتب بياناتك عشان نسجل الطلب.</p><form id="order-form"><label>الاسم<input name="customer_name" required minlength="2" placeholder="اسمك بالكامل"></label><label>رقم الموبايل<input name="phone" type="tel" required minlength="8" placeholder="01xxxxxxxxx"></label><label>العنوان<input name="address" required minlength="5" placeholder="المنطقة والشارع ورقم العقار"></label><label>ملاحظات (اختياري)<textarea name="notes" placeholder="أي تفاصيل تحب تضيفها"></textarea></label><div class="modal-total">الإجمالي: <b id="modal-total">0 جنيه</b></div><button class="btn dark full" type="submit">تأكيد الطلب</button><div id="order-result" role="status"></div></form></div></div>
+<div class="toast" id="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>
