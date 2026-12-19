@@ -10,7 +10,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 BASE = Path(__file__).resolve().parent.parent
-DB = BASE / "loqma.db"
+DB = Path("/tmp/loqma.db")
 STATIC = BASE / "app" / "static"
 
 MENU = [
